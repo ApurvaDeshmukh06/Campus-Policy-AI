@@ -1,0 +1,42 @@
+[
+    {
+        "question": "What is the minimum attendance required?",
+        "answer": "Students must maintain 75% attendance."
+    },
+    {
+        "question": "What are the library opening hours?",
+        "answer": "The library is open from 9 AM to 6 PM."
+    },
+    {
+        "question": "What happens if I submit an assignment late?",
+        "answer": "Late submissions may be subject to the rules specified by the respective faculty member or department. Students are expected to submit assignments within the deadline specified by the respective faculty member."
+    },
+    {
+        "question": "What is the attendance rule for semester exams?",
+        "answer": "Students must maintain a minimum attendance of 75% during the semester to be eligible for the semester exams."
+    },
+    {
+        "question": "What happens when a student has attendance below 75%?",
+        "answer": "A student whose attendance falls below 75% may be detained from appearing for the semester examination."
+    },
+    {
+        "question": "What happens if a student fails to meet the required attendance?",
+        "answer": "Students whose attendance falls below 75% may be detained from appearing for the semester examination."
+    },
+    {
+        "question": "When does the semester examination start?",
+        "answer": "The semester examination schedule is announced by the college examination department. Students should check the official examination notice for the exact examination dates."
+    },
+    {
+        "question": "What should students do if laboratory equipment is damaged?",
+        "answer": "Students should report damaged or malfunctioning equipment to the laboratory staff."
+    },
+    {
+        "question": "What should students carry when attending an examination?",
+        "answer": "Students should carry their valid college ID card when required for attending an examination."
+    },
+    {
+        "question": "What should students carry when using the library?",
+        "answer": "Students should carry their college ID card when using the library."
+    }
+]
